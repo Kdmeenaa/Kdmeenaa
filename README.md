@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Krishna Das Meena                     mek127142@gmail.com
 
-### Java Full Stack Software Engineer | 2.5 YOE | Java | Spring Boot | Microservices | React | Angular | Open Source
+### Java Full Stack Software Engineer | 2.8 YOE | Java | Spring Boot | Microservices | React | Angular | Open Source
 
 I’m a **Java Full Stack Software Engineer with 2+ years of experience** building scalable web applications, backend services, REST APIs, and SaaS products using **Java, Spring Boot, Microservices, React.js, Angular, SQL, and cloud technologies**.
 
